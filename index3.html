@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>منتجاتنا - متجر يانيس</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: #121212;
+      color: white;
+    }
+
+    nav {
+      background: #1e1e1e;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #00c897;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background: #1e1e1e;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+    .product p {
+      color: #aaa;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .product a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #00c897;
+      color: black;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .product a:hover {
+      background: #00a37e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a1a;
+      color: #888;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index1.html">الرئيسية</a></li>
+      <li><a href="index2.html">من نحن</a></li>
+      <li><a href="index3.html" class="active">منتجاتنا</a></li>
+      <li><a href="index4.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200.png?text=Hack+Tool+1" alt="منتج 1">
+      <h3>أداة تهكير متقدمة</h3>
+      <p>أداة لاختبار الاختراق والشبكات</p>
+      <a href="#">اطلب الآن</a>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200.png?text=Dark+Theme+Wallpapers" alt="منتج 2">
+      <h3>خلفيات هاكر داكنة</h3>
+      <p>مجموعة مميزة بدقة عالية</p>
+      <a href="#">اطلب الآن</a>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200.png?text=Yanis+T-Shirt" alt="منتج 3">
+      <h3>تيشيرت يانيس</h3>
+      <p>قماش فاخر بتصميم هاكر</p>
+      <a href="#">اطلب الآن</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 جميع الحقوق محفوظة - متجر يانيس
+  </footer>
+
+</body>
+</html>

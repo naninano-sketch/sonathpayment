@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اتصل بنا - متجر يانيس</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: #0f0f0f;
+      color: white;
+    }
+
+    nav {
+      background: #1a1a1a;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #00c897;
+    }
+
+    .contact-section {
+      padding: 50px 30px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 32px;
+      color: #00c897;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #1f1f1f;
+      color: white;
+      font-size: 16px;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      box-shadow: 0 0 5px #00c897;
+    }
+
+    button {
+      padding: 14px;
+      background: #00c897;
+      border: none;
+      color: black;
+      font-weight: bold;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #00a37e;
+    }
+
+    .info {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .info a {
+      color: #00c897;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a1a;
+      color: #888;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index1.html">الرئيسية</a></li>
+      <li><a href="index2.html">من نحن</a></li>
+      <li><a href="index3.html">منتجاتنا</a></li>
+      <li><a href="index4.html" class="active">اتصل بنا</a></li>
+    </ul>
+  </nav>
+
+  <section class="contact-section">
+    <h2>تواصل معنا الآن</h2>
+    <form>
+      <input type="text" placeholder="اسمك الكامل" required>
+      <input type="email" placeholder="بريدك الإلكتروني" required>
+      <textarea rows="5" placeholder="رسالتك..." required></textarea>
+      <button type="submit">إرسال الرسالة</button>
+    </form>
+
+    <div class="info">
+      <p>📞 الهاتف: <strong>0783149700</strong></p>
+      <p>📨 تواصل معنا على التيليجرام: 
+        <a href="https://t.me/abdou_gribissa" target="_blank">اضغط هنا</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 جميع الحقوق محفوظة - متجر يانيس
+  </footer>
+
+</body>
+</html>
